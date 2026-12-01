@@ -23,7 +23,7 @@
     "@iconify-json/lucide": "^1.2.151",
     "astro-icon": "^1.2.0",
     "fuse.js": "^7.5.0",
-    "glob": "^14.0.3",
+    "glob": "^14.0.6",
     "gray-matter": "^4.0.3",
     "rehype-pretty-code": "^0.14.6",
     "shiki": "^4.6.0",
